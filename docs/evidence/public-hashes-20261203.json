@@ -1,0 +1,173 @@
+{
+  "checkedAt": "2026-12-03T06:42:37.583189+00:00",
+  "url": "https://nguyenhonggiang2407.github.io/St4/",
+  "applicationCommit": "22375f9c2a763dda2a1b53a668e435b38d5e951e",
+  "buildOrigin": "canonical Git archive; LF source exactly as Linux CI",
+  "rootIndexMatches": true,
+  "files": [
+    {
+      "path": "docs/MEDIA.md",
+      "status": 200,
+      "sha256": "0941bae23267c8ef340bf9ead0892017226cdc98266e442d7dcbac6a76a51123",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "favicon.svg",
+      "status": 200,
+      "sha256": "7ee66890b98372f5306baaaa803777f6ba18cb21fb6a76e4922bd6cb9e162f78",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "fonts/BebasNeue-Regular.ttf",
+      "status": 200,
+      "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "fonts/Manrope-wght.ttf",
+      "status": 200,
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "icons/icon-192.png",
+      "status": 200,
+      "sha256": "a0deabb0c731b4f14e4bd23d69bb11563bf406df04b6ba4ffb677ac6db74e32b",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "icons/icon-512.png",
+      "status": 200,
+      "sha256": "89aa4ee38d826b1b3765d6cb665f8191913a640114b28a5a6f21e7c76dad44cb",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "b276bea2e5e7d07bcc8cafb29b3c3764f2c90612e358dfb7887c8cdff53e198f",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSE",
+      "status": 200,
+      "sha256": "4826e4ef56d2292e86788831e7687769d7a1428c60262e9c3fba522eb2bea77e",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSES/code/YangAtlas-MIT.txt",
+      "status": 200,
+      "sha256": "055ccdc8eb22f95ff180290ed620963e90ed34438956afc3a2a5b8d25c2358d9",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSES/fonts/BebasNeue-OFL.txt",
+      "status": 200,
+      "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSES/fonts/Manrope-OFL.txt",
+      "status": 200,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSES/fonts/sources.json",
+      "status": 200,
+      "sha256": "0d468d1ba3587fa3e31c7d3ac8f2c079e4a626aad4f4f4a616c9119196535a3f",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSES/photos/manifest.json",
+      "status": 200,
+      "sha256": "bbbc109869a28716b4c4d886077b2450756b3ee2fe7c2e7eaf649c5804eeb703",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "LICENSES/photos/source-link-check.json",
+      "status": 200,
+      "sha256": "2d3a928005bfb4bb8e7dc5b238990a51ac754364fee1bd3685a939894e3621ad",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "manifest.webmanifest",
+      "status": 200,
+      "sha256": "c7991ed447ffe1bc6130ec4d568ba9e0a95bc7d8133f9851b37edd16ad3ff95c",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "media/bunny-cover.png",
+      "status": 200,
+      "sha256": "b4bfbbc7993413e7e9d7e8156b694e13831d361d14fb0f78bfe9fe9e96f55b26",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "media/sintel-cover.jpg",
+      "status": 200,
+      "sha256": "7c1488e1ea252a604e5fac66073153fc564d3453f657d3bc710bbb83f3f67283",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "media/spring-cover.webp",
+      "status": 200,
+      "sha256": "7fa5ebeef3994e9ccffe9c359a00ae4d1cf8d5a83dcaac8ab6a2b6c31d26a3be",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "media/steel-cover.jpg",
+      "status": 200,
+      "sha256": "5ba372c8b9e63c4bff55a1873f6e5a7d5ac7083aee2e3b26d80c1437b59fe165",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "service-worker.js",
+      "status": 200,
+      "sha256": "83752f4f0305730a7ad1c3b62a7f74444173ef78e23a5ec234002c5f70eee46c",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "src/app.js",
+      "status": 200,
+      "sha256": "1c23e48eab923282287cb605c127bf7e8426a312d8e529d18eb4672a1d1d86de",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "src/catalog.js",
+      "status": 200,
+      "sha256": "e6fcfc6563656fed29f19e174a8af805315a5a8d5a296444a0b9374a84eb4f9e",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "src/domain.js",
+      "status": 200,
+      "sha256": "8942aaf504febcab523a527f37a8154c8903496d1cdb52af1d2b0c1c329b28ba",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "src/fonts.css",
+      "status": 200,
+      "sha256": "5cc63b28074ad19145ea627a3ac0b5488ab52533146ed92099e63f6a94d131a2",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "src/offline.js",
+      "status": 200,
+      "sha256": "47dc0641b73bcbf15d1a8b4cb68cb9dd918723d1d23556d6bf469632b8b52771",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "src/styles.css",
+      "status": 200,
+      "sha256": "430fc7ffa76e4e8af47fe4612dc6f4104a9ac42fb4f6ec20500ff98ad3aba5bc",
+      "matchesCanonicalGitBuild": true
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "status": 200,
+      "sha256": "579116d4fc0d575528993cbcb98c5a7ef3d01b36ee2576e236db8b6c10544a28",
+      "matchesCanonicalGitBuild": true
+    }
+  ],
+  "allFilesMatch": true,
+  "fileCount": 27
+}

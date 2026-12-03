@@ -1,0 +1,20 @@
+{
+  "applicationCommit": "22375f9c2a763dda2a1b53a668e435b38d5e951e",
+  "runId": 47051821391,
+  "runUrl": "https://github.com/nguyenhonggiang2407/St4/actions/runs/47051821391",
+  "verifyJob": 144065379110,
+  "publishJob": 144065824008,
+  "result": "success",
+  "excerpts": [
+    "2026-12-03T06:40:30.4202084Z found 0 vulnerabilities",
+    "2026-12-03T06:40:30.9874270Z ℹ tests 25",
+    "2026-12-03T06:40:30.9874881Z ℹ pass 25",
+    "2026-12-03T06:40:30.9875180Z ℹ fail 0",
+    "2026-12-03T06:40:31.1246537Z Verified 8 unchanged image/font/license files, four sourced film entries and self-hosted font paths.",
+    "2026-12-03T06:40:31.4573836Z found 0 vulnerabilities",
+    "2026-12-03T06:40:31.6190677Z Built 27 static files (2781.7 KiB). Offline release 6572e687b6cd44c89f06c361: 26 integrity-checked resources. No runtime dependencies.",
+    "2026-12-03T06:41:15.6492330Z ℹ tests 13",
+    "2026-12-03T06:41:15.6492760Z ℹ pass 13",
+    "2026-12-03T06:41:15.6492956Z ℹ fail 0"
+  ]
+}

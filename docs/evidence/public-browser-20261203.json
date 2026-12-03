@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-03T06:43:54.066305+00:00",
+  "url": "https://nguyenhonggiang2407.github.io/St4/",
+  "applicationCommit": "22375f9c2a763dda2a1b53a668e435b38d5e951e",
+  "scope": "Fresh isolated Chromium sessions on the public Pages URL; no backend writes",
+  "passed": 5,
+  "failed": 0,
+  "cases": [
+    "empty first library and licensed discovery",
+    "metadata and separate viewing history/ratings survive reload",
+    "actual CSV/JSON download and atomic restore",
+    "390px keyboard/focus/dialog/image usability",
+    "fresh offline page: append history, export and reload"
+  ],
+  "diagnostics": {
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "unexpectedHTTPFailures": 0,
+    "externalAutomaticRequests": 0,
+    "backendWrites": 0
+  },
+  "screenshots": {
+    "docs/screenshots/reel/live-journal-offline-desktop.png": "2f5cac267e2696d0d26209a5486dd3a976908b9e034f193a0de67641ae7c9ea8",
+    "docs/screenshots/reel/live-welcome-desktop.png": "da491df7e74438c34b40d4d25fa02c36dd61e21adda18f1cff477d66cbac6445"
+  },
+  "limits": [
+    "Chromium only; mobile viewport emulation",
+    "No physical-phone installation or cloud synchronization claim",
+    "Test entries are fictional personal data in isolated browser storage"
+  ]
+}

@@ -36,8 +36,32 @@ Film artwork is a licensed Blender frame, not a generated UI mockup.
 
 </details>
 
-CI and public deployment are checked separately after pushing the source; the
-final run/URL will be appended here. A workflow file alone does not prove success.
+## GitHub CI and independent live checks
+
+Application commit: `22375f9c2a763dda2a1b53a668e435b38d5e951e`.
+[Run 47051821391](https://github.com/nguyenhonggiang2407/St4/actions/runs/47051821391)
+completed successfully: verify job 144065379110 and publish job 144065824008.
+Decoded CI logs confirm 25 native tests, 13 browser tests, 8 asset hashes,
+dependency audit 0 and offline release `6572e687b6cd44c89f06c361`.
+[Recorded excerpts](evidence/ci-20261203.json).
+
+Opened the actual public [Pages URL](https://nguyenhonggiang2407.github.io/St4/)
+in fresh Chromium contexts. **5/5 public scenarios passed**: first-use discovery,
+metadata/history and reload, real CSV/JSON downloads and atomic restore, mobile
+dialogs/focus/images, and a fresh offline page with appended history/export/reload.
+All diagnostics remained clear of runtime/console/HTTP failures, automatic external
+requests and backend writes. [Public browser record](evidence/public-browser-20261203.json).
+
+All **27 public files returned 200 and matched SHA-256** against a build of the
+canonical Git archive, including the generated worker and root index. This avoids
+mistaking Windows CRLF working-tree bytes for Linux CI bytes.
+[Per-file evidence](evidence/public-hashes-20261203.json).
+
+![Actual public Pages homepage](screenshots/reel/live-welcome-desktop.png)
+![Actual public journal opened and edited offline](screenshots/reel/live-journal-offline-desktop.png)
+
+Live screenshot entries are test fixtures in an isolated browser profile. No
+production database, real user's collection, accounts or payments were touched.
 
 ## Limits
 

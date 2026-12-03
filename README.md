@@ -4,15 +4,21 @@ Phát triển tiếp **repo St4 hiện có**: từ bài giao diện REEL thành 
 quản lý phim muốn xem và cảm nhận sau mỗi lần xem. Không cần tài khoản; dữ liệu
 lưu trong trình duyệt. Đây là dự án frontend, không phải bằng chứng Java Backend.
 
+[Demo công khai](https://nguyenhonggiang2407.github.io/St4/) ·
+[CI đã đạt](https://github.com/nguyenhonggiang2407/St4/actions/runs/47051821391) ·
 [Source](https://github.com/nguyenhonggiang2407/St4) ·
 [Kiểm thử](docs/VALIDATION.md) · [Kiến trúc](docs/ARCHITECTURE.md) ·
 [Nguồn ảnh/font](docs/MEDIA.md) · [Bản giao diện cũ](legacy/README.md)
 
-![REEL đang chạy: trang đầu với tủ phim rỗng](docs/screenshots/reel/welcome-desktop.png)
+![REEL live: trang đầu với tủ phim rỗng](docs/screenshots/reel/live-welcome-desktop.png)
 
-Ảnh chụp Chromium từ bản build thực, không phải mockup; nguồn khung hình Spring
+Ảnh chụp Chromium từ URL Pages công khai ngày 03/12/2026; nguồn khung hình Spring
 được ghi trong [MEDIA.md](docs/MEDIA.md). Xem thêm ảnh mobile và nhật ký trong
 [báo cáo kiểm thử](docs/VALIDATION.md).
+
+Đã xác minh commit ứng dụng `22375f9`: **25 kiểm thử native + 13 ca trình duyệt**
+đạt trong CI; **5 ca chạy lại trên live** đạt. Toàn bộ 27 file public khớp SHA-256
+bản build từ Git, audit dependency không có advisory tại lần kiểm tra 03/12/2026.
 
 ## Chức năng
 
