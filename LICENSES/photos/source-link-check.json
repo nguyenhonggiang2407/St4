@@ -1,0 +1,42 @@
+{
+  "checkedAtUtc": "2026-12-03T06:35:30.747627+00:00",
+  "purpose": "Direct HTTP verification of official image-license pages. Historical source attribution and hashes remain in manifest.json.",
+  "results": [
+    {
+      "url": "https://peach.blender.org/about/",
+      "status": 200,
+      "resolvedUrl": "https://peach.blender.org/about/",
+      "creativeCommonsLinks": [
+        "http://creativecommons.org/licenses/by/3.0/"
+      ],
+      "licenseMention": true
+    },
+    {
+      "url": "https://durian.blender.org/sharing/",
+      "status": 200,
+      "resolvedUrl": "https://durian.blender.org/sharing/",
+      "creativeCommonsLinks": [
+        "http://creativecommons.org/licenses/by/3.0/"
+      ],
+      "licenseMention": true
+    },
+    {
+      "url": "https://mango.blender.org/sharing/",
+      "status": 200,
+      "resolvedUrl": "https://mango.blender.org/sharing/",
+      "creativeCommonsLinks": [
+        "http://creativecommons.org/licenses/by/3.0/"
+      ],
+      "licenseMention": true
+    },
+    {
+      "url": "https://studio.blender.org/projects/spring/pages/about/",
+      "status": 200,
+      "resolvedUrl": "https://studio.blender.org/projects/spring/pages/about/",
+      "creativeCommonsLinks": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "licenseMention": true
+    }
+  ]
+}

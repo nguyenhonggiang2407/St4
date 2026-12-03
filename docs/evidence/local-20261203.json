@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-03T06:39:29.234295+00:00",
+  "sourceBaseCommit": "bfa1a2e23806f1500edb623e20bc93568de30157",
+  "scope": "Local built artifact before first publication, isolated contexts at /St4/",
+  "native": {
+    "passed": 25,
+    "failed": 0,
+    "includes": {
+      "domain": 23,
+      "legacySnapshots": 2
+    }
+  },
+  "browser": {
+    "passed": 13,
+    "failed": 0,
+    "viewports": [
+      "1440x1000",
+      "390x844"
+    ],
+    "realActions": [
+      "filmCRUD",
+      "viewingCRUD",
+      "JSON/CSV downloads and restore",
+      "quota/unavailable/corrupt storage",
+      "stale tabs",
+      "fresh offline page and write",
+      "genre-removal regression",
+      "overlong-search regression"
+    ]
+  },
+  "assets": {
+    "unchangedImageFontLicenseHashes": 8,
+    "films": 4
+  },
+  "dependencyAudit": {
+    "vulnerabilities": 0,
+    "date": "2026-12-03"
+  },
+  "sourceSHA256LF": {
+    "src/app.js": "1c23e48eab923282287cb605c127bf7e8426a312d8e529d18eb4672a1d1d86de",
+    "src/domain.js": "8942aaf504febcab523a527f37a8154c8903496d1cdb52af1d2b0c1c329b28ba",
+    "src/catalog.js": "e6fcfc6563656fed29f19e174a8af805315a5a8d5a296444a0b9374a84eb4f9e",
+    "src/styles.css": "430fc7ffa76e4e8af47fe4612dc6f4104a9ac42fb4f6ec20500ff98ad3aba5bc",
+    "src/offline.js": "47dc0641b73bcbf15d1a8b4cb68cb9dd918723d1d23556d6bf469632b8b52771",
+    "public/service-worker.js": "165644103a82a761a713b4900450f37c414fab279ff3f37c0afde36750726d7b",
+    "scripts/build.mjs": "d2961f32bb7a74b0442212f5c97c8a7e5869bb8e692625b66648f0ce044b7845"
+  },
+  "screenshots": {
+    "origin": "Actual isolated local Chromium built-app sessions; fictional personal test entries, not real user history",
+    "files": {
+      "docs/screenshots/reel/journal-mobile.png": "0f27209f7b62c3890906f50625bf21f49df6635e5845ec551afd9d87ae622f0d",
+      "docs/screenshots/reel/viewing-history-desktop.png": "42361d58888388628ada6d3eae6ee0f941cf92c9e8e7edb7131afaa00d1cfa9c",
+      "docs/screenshots/reel/welcome-desktop.png": "a828b3f41a330904ccac7cad75775065de95f6103c96056713c953cdafa96ed4",
+      "docs/screenshots/reel/welcome-mobile.png": "af902de4a0cd70381e0b1860c7fc29c5a7e58810073926f9d07fcef62fa13def"
+    }
+  },
+  "limits": [
+    "Chromium desktop/mobile emulation only",
+    "No real phone install or Firefox/WebKit test",
+    "No cloud sync/backend/streaming",
+    "CI and public deploy verified separately after push"
+  ]
+}

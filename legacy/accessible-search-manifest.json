@@ -1,0 +1,19 @@
+{
+  "sourceRepository": "https://github.com/nguyenhonggiang2407/St4",
+  "sourceCommit": "95346b736faaebcaf138879cabb36505c168348b",
+  "purpose": "Preserve the later accessible-catalog-search branch alongside the original pre-journal UI; the remote branch remains unchanged.",
+  "files": [
+    {
+      "source": "index.html",
+      "preserved": "legacy/accessible-catalog-search/index.html",
+      "gitBlob": "89ee9779dc04ce844e710c5af06879ff45500d87",
+      "sha256": "5fd27598385f42d24b6ca0a1cf6d08cf9a3e8699da49e89a6c32e55c4d666d8e"
+    },
+    {
+      "source": "README.md",
+      "preserved": "legacy/accessible-catalog-search/README.md",
+      "gitBlob": "57ad79ac44df1c7c5fa19c46bc07093225a2c319",
+      "sha256": "695c223e28972a7d0cffcb77ba1facfb5d53f60f1775cec4bdcaafbbf1e4b68a"
+    }
+  ]
+}

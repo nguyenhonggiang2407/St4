@@ -1,42 +1,87 @@
-# REEL — static movie UI study
+# REEL — Tủ phim & nhật ký xem cá nhân
 
-Một bài thực hành giao diện duyệt phim, gồm HTML, CSS và JavaScript trong
-`index.html`. Tên repository là **St4**; thương hiệu minh họa trong giao diện là REEL.
+Phát triển tiếp **repo St4 hiện có**: từ bài giao diện REEL thành ứng dụng JavaScript
+quản lý phim muốn xem và cảm nhận sau mỗi lần xem. Không cần tài khoản; dữ liệu
+lưu trong trình duyệt. Đây là dự án frontend, không phải bằng chứng Java Backend.
 
-## Phạm vi thực tế
+[Source](https://github.com/nguyenhonggiang2407/St4) ·
+[Kiểm thử](docs/VALIDATION.md) · [Kiến trúc](docs/ARCHITECTURE.md) ·
+[Nguồn ảnh/font](docs/MEDIA.md) · [Bản giao diện cũ](legacy/README.md)
 
-- Hero, hàng thẻ phim cuộn ngang, thể loại, trang chi tiết và vùng player minh họa.
-- Toggle ô tìm kiếm, tab hồ sơ, nút cuộn hàng và quay lại đầu trang.
-- Skeleton tải ban đầu và bố cục responsive.
+![REEL đang chạy: trang đầu với tủ phim rỗng](docs/screenshots/reel/welcome-desktop.png)
 
-Danh sách/tên phim, năm và tiến độ xem là dữ liệu minh họa trong JavaScript.
-Nhãn điểm IMDb tĩnh/ngẫu nhiên trước đây được thay bằng nhãn minh họa trong đợt audit;
-giao diện không có nguồn đánh giá người dùng.
-Nút player chỉ đổi trạng thái hiển thị; **không phát video**.
-Chưa có backend, tìm kiếm dữ liệu, đăng nhập, thanh toán hoặc lưu lịch sử xem.
+Ảnh chụp Chromium từ bản build thực, không phải mockup; nguồn khung hình Spring
+được ghi trong [MEDIA.md](docs/MEDIA.md). Xem thêm ảnh mobile và nhật ký trong
+[báo cáo kiểm thử](docs/VALIDATION.md).
 
-## Chạy thử
+## Chức năng
 
-Mở `index.html` bằng trình duyệt. Để phục vụ qua HTTP, dùng một static server, ví dụ
-nếu đã cài Python:
+- Thêm, sửa, xóa và hoàn tác phim; trạng thái muốn xem, đang xem, đã xem.
+- Tìm tên/thể loại/ghi chú, hỗ trợ tiếng Việt không dấu; lọc và sắp xếp tủ phim.
+- Nhiều lần xem cho mỗi phim: ngày, điểm và cảm nhận riêng; sửa/xóa/hoàn tác.
+  Điểm phim và điểm mỗi lần xem là hai giá trị độc lập.
+- Xuất JSON đầy đủ; kiểm tra schema và xác nhận trước khi khôi phục.
+  CSV là bảng tổng hợp, xử lý ô có thể bị spreadsheet hiểu thành công thức.
+- Cảnh báo lỗi lưu/quota, bản lưu hỏng và xung đột hai tab; vẫn cho xuất
+  bản sửa trong bộ nhớ để phục hồi.
+- Giao diện desktop/mobile, bàn phím và ứng dụng ngoại tuyến sau lần tải đầy đủ
+  qua HTTPS/localhost. Cài PWA phụ thuộc hỗ trợ của trình duyệt.
+- Tùy chọn thêm bốn phim mở Blender có nguồn và giấy phép; tủ ban đầu rỗng.
+  Phim tự nhập dùng bìa chữ, không tự tải poster từ dịch vụ ngoài.
 
-```powershell
-python -m http.server 8080 --bind 127.0.0.1
+Không phát video, không có điểm IMDb/đánh giá cộng đồng, không đồng bộ đám mây.
+Đánh dấu đã xem không tự tạo nhật ký; thống kê chỉ tính dữ liệu người dùng nhập.
+
+## Chạy trên máy
+
+Cần **Node.js 24+**, npm và Git. Không cần database, API key hoặc `.env`.
+
+```sh
+git clone https://github.com/nguyenhonggiang2407/St4.git
+cd St4
+npm ci
+npm run dev
 ```
 
-Mở `http://127.0.0.1:8080`. Không có bước build hoặc dependency npm.
-Chưa xác minh một URL public demo cho repo này; không gắn nhãn streaming service.
+Mở `http://127.0.0.1:4177/`. Bản dev chưa có cache ngoại tuyến hoàn chỉnh.
+Để thử bản build và PWA:
 
-## Cấu trúc và kiểm tra
+```sh
+npm run check
+npm test
+npm run assets:check
+npm run build
+npm run preview
+```
 
-`index.html` chứa token màu, CSS, markup và script tạo dữ liệu giả.
-Kiểm tra thủ công cần gồm màn hình 390 px/desktop, bàn phím, toggle tìm kiếm,
-tab hồ sơ, nút cuộn và lỗi khi nguồn ảnh/font bên ngoài không truy cập được.
-Kết quả audit ngày 04/11/2026 nằm trong [docs/verification.md](docs/verification.md).
+Dừng dev trước khi chạy preview vì cùng dùng cổng 4177. Kiểm thử thao tác thật:
 
-## Nguồn và giấy phép
+```sh
+npx playwright install chromium
+npm run test:browser
+```
 
-Ảnh hiện được tham chiếu bằng URL Unsplash; font tải từ Google Fonts.
-Chưa có bảng nguồn từng ảnh/tác giả hoặc LICENSE cho toàn bộ code.
-Không xem đây là giấy phép phân phối lại ảnh, phim, poster hoặc thương hiệu.
-Đợt audit giữ nguyên tài nguyên và comment hiện có, không thêm ảnh stock hoặc video mới.
+CI dùng `npx playwright install --with-deps chromium` trên Ubuntu và chỉ xuất bản
+artifact qua kiểm thử. Kết quả, ảnh chạy thật và URL live được ghi trong
+[VALIDATION.md](docs/VALIDATION.md); file cấu hình chưa chứng minh trạng thái live.
+
+## Dữ liệu và giới hạn
+
+`localStorage` khóa `reel:v1`, schema 1; tối đa 500 phim, 100 lần xem/phim và
+4 MiB cho JSON. Xóa dữ liệu site, đổi browser hoặc thiết bị không tự mang theo
+tủ phim: **hãy xuất JSON trước**. CSV không thay thế bản sao đầy đủ.
+Trình duyệt private hoặc thiếu dung lượng có thể không lưu được, dù giao diện
+vẫn giữ bản sửa trong phiên. Không nhập dữ liệu nhạy cảm trên thiết bị dùng chung.
+
+## Lịch sử, giấy phép và hướng phát triển
+
+Giữ Git history, tác giả và snapshot byte-exact của giao diện gốc cùng nhánh
+tìm kiếm cũ; [manifest](legacy/source-manifest.json) được kiểm tra tự động.
+Bản cũ không nằm trong build mới. Mã mới có MIT với phạm vi rõ; hạ tầng tái sử dụng
+từ YangAtlas giữ notice MIT riêng. Ảnh phim giữ CC BY 3.0/4.0, font giữ SIL OFL.
+Xem [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md); không áp giấy phép mới hồi tố
+cho bản gốc hoặc tài nguyên chưa xác minh.
+
+Hướng tiếp theo: kiểm thử Firefox/WebKit và cài trên điện thoại thật; nâng schema
+có migration trước khi thêm tag/danh sách; cân nhắc đồng bộ tùy chọn sau khi có
+thiết kế tài khoản, quyền truy cập và xung đột. Các mục này chưa triển khai.

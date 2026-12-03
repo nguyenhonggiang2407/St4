@@ -1,0 +1,15 @@
+/* Unmodified official font files; original SIL OFL notices in LICENSES/fonts/. */
+@font-face {
+  font-family: Manrope;
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../fonts/Manrope-wght.ttf') format('truetype');
+}
+@font-face {
+  font-family: Bebas;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/BebasNeue-Regular.ttf') format('truetype');
+}

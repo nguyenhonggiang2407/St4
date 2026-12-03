@@ -1,0 +1,21 @@
+{
+  "preservedAt": "2026-11-05T13:53:34.491Z",
+  "sourceRepository": "https://github.com/nguyenhonggiang2407/St4",
+  "sourceCommit": "bfa1a2e23806f1500edb623e20bc93568de30157",
+  "files": [
+    {
+      "source": "index.html",
+      "preserved": "legacy/reel-ui/index.html",
+      "sourceCommit": "bfa1a2e23806f1500edb623e20bc93568de30157",
+      "gitBlob": "9fb1ee58679f1e61c4fcbd0aa21e1523dd5714a9",
+      "sha256": "e1f07b1e1508e88bafe37cb89fab10d4161985bcac4819ec0466d21596847fd3"
+    },
+    {
+      "source": "README.md",
+      "preserved": "legacy/reel-ui/README-original.md",
+      "sourceCommit": "bfa1a2e23806f1500edb623e20bc93568de30157",
+      "gitBlob": "738b54a334f1b5b41d3348573a51b9abc402e0d5",
+      "sha256": "0ad1ddab6d4b13a436953f70723d47ecc834e2b040efbf75bf5c69df89468b6a"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png -text
+*.jpg -text
+*.webp -text
+*.ttf -text
+legacy/reel-ui/* -text
+legacy/accessible-catalog-search/* -text
